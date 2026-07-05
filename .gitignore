@@ -1,0 +1,141 @@
+# ============================================
+# Python — Bytecode, cache, build artifacts
+# ============================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+wheels/
+share/python-wheels/
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+*~
+
+
+# ============================================
+# Datasets — raw & processed
+# ============================================
+*.csv
+*.csv.gz
+*.tsv
+*.tsv.gz
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.arrow
+data/raw/**
+data/interim/**
+data/external/**
+data/processed/**/*.npy
+data/processed/**/*.npz
+data/processed/**/*.pkl
+data/processed/**/*.joblib
+data/processed/**/*.h5
+datasets/**
+
+
+# ============================================
+# NumPy / serialized arrays
+# ============================================
+*.npy
+*.npz
+
+
+# ============================================
+# Model checkpoints & artifacts
+# ============================================
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.onnx
+*.pb
+*.tflite
+*.mlmodel
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.onnx
+checkpoints/
+runs/
+wandb/
+mlruns/
+logs/
+
+
+# ============================================
+# Virtual environments
+# ============================================
+.env
+venv/
+.venv/
+env/
+.env.local
+.env.*.local
+
+
+# ============================================
+# Jupyter Notebook cruft
+# ============================================
+.ipynb_checkpoints/
+
+
+# ============================================
+# IDE / Editor
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+
+# ============================================
+# OS files
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+
+# ============================================
+# Logs
+# ============================================
+*.log
+
+
+# ============================================
+# Coverage / testing
+# ============================================
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.pytest_cache/
+
+
+# ============================================
+# mkdocs / sphinx docs
+# ============================================
+_site/
+site/
